@@ -1,0 +1,9 @@
+Sebaran asal mahasiswa UIKA Bogor
+
+Ekstrak ZIP ini lalu klik dua kali index.html (Chrome, Edge, atau Firefox terbaru). Tidak perlu internet.
+
+Data: hanya jumlah orang per kecamatan, minggu, dan kelompok program. Tidak ada nama, NIK, atau kontak.
+Sumber: laporan biodata pendaftar periode 2026 Ganjil; jalan OpenStreetMap lewat Overture Maps;
+elevasi Terrain Tiles (AWS); batas wilayah cahyadsn/wilayah_boundaries (Kepmendagri 2025).
+Kota Bogor 3D: bangunan OpenStreetMap/Overture Maps (tinggi sebagian besar perkiraan), citra Sentinel-2.
+Proyeksi memakai asumsi pertumbuhan yang bisa diubah, bukan prakiraan.
